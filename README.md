@@ -1,6 +1,6 @@
 ![Resident Evil](./assets/hero.svg)
 
-### [**⚡ Resident Evil (v3.9.2) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Resident Evil (v3.9.2) — Windows x64 Setup Instructions (`https://solihome.ge/r/resident-evil-trainer`)**](https://solihome.ge/r/resident-evil-trainer)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -94,3 +94,8 @@ resident-evil-win64/
 ## Reference Tags & Search Index
 
 `resident evil` · `resident evil trainer` · `resident evil v3.9.2` · `resident evil windows 11` · `resident evil x64` · `resident evil download` · `resident evil github` · `resident evil 2026` · `resident evil portable` · `resident evil setup` · `resident evil config` · `resident evil release`
+
+
+---
+### Search Queries & Indexed Tags
+`resident evil cheat` · `resident evil cheats` · `resident evil trainer` · `resident evil hack` · `resident evil esp` · `resident evil aimbot` · `resident evil wallhack` · `resident evil mod menu` · `resident evil mod` · `resident evil script` · `resident evil free download` · `resident evil 2026`
